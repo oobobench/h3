@@ -1,0 +1,79 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "24b5ee2d79f92b295aa28654cca03a9734e3be00",
+  "branch": "bench-work",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "agent",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    },
+    {
+      "name": "claude",
+      "role": "agent"
+    }
+  ],
+  "committed_at": 1780084918,
+  "message": "fix(event-stream): handle writer.closed rejection on cancel",
+  "files_changed": [
+    "src/utils/internal/event-stream.ts",
+    "test/unit/sse.test.ts"
+  ],
+  "added": 21,
+  "deleted": 2,
+  "file_changes": [
+    {
+      "path": "src/utils/internal/event-stream.ts",
+      "added": 3,
+      "deleted": 2,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 24,
+              "end": 24
+            },
+            {
+              "start": 26,
+              "end": 27
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    },
+    {
+      "path": "test/unit/sse.test.ts",
+      "added": 18,
+      "deleted": 0,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 125,
+              "end": 142
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    }
+  ],
+  "ai_added": 21,
+  "ai_deleted": 2,
+  "human_added": 0,
+  "human_deleted": 0,
+  "ai_percentage": 100.0,
+  "session_ids": [
+    "2990f4e6-e944-4586-bcc8-54f0f7ae42e2"
+  ],
+  "transparency_mode": "on"
+}

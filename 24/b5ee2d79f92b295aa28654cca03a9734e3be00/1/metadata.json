@@ -1,0 +1,32 @@
+{
+  "session_id": "2990f4e6-e944-4586-bcc8-54f0f7ae42e2",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 42,
+  "output_tokens": 21896,
+  "cache_read_tokens": 1588655,
+  "cache_creation_tokens": 84845,
+  "duration_secs": 137,
+  "tool_calls": 14,
+  "files_touched": [
+    "test/unit/sse.test.ts",
+    "src/utils/internal/event-stream.ts"
+  ],
+  "tool_usage": {
+    "Edit": 3,
+    "Bash": 8,
+    "Read": 3
+  },
+  "bash_commands": [
+    "pnpm vitest run test/unit/sse.test.ts 2>&1 | tail -60",
+    "git stash && pnpm vitest run test/unit/sse.test.ts 2>&1 | tail -20",
+    "git stash pop 2>&1",
+    "pnpm vitest run test/unit/sse.test.ts -t \"push stops retrying\" 2>&1 | tail -15",
+    "pnpm vitest run test/unit/sse.test.ts 2>&1 | tail -15",
+    "pnpm vitest run 2>&1 | tail -20",
+    "git stash && pnpm vitest run test/stream.test.ts 2>&1 | tail -10 && git stash pop",
+    "git add src/utils/internal/event-stream.ts test/unit/sse.test.ts && git status"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
