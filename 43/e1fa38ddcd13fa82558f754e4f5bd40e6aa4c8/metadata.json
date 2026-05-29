@@ -1,0 +1,57 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "43e1fa38ddcd13fa82558f754e4f5bd40e6aa4c8",
+  "branch": "HEAD",
+  "author": "Nick Spaargaren <20847106+nickspaargaren@users.noreply.github.com>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Nick Spaargaren <20847106+nickspaargaren@users.noreply.github.com>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081644,
+  "message": "docs: remove `await-thenable` lint rule and fix invalid `await` usage (#1353)",
+  "files_changed": [
+    ".oxlintrc.json",
+    "src/utils/proxy.ts",
+    "test/bench/bench.test.ts",
+    "test/happydom.test.ts"
+  ],
+  "added": 3,
+  "deleted": 4,
+  "file_changes": [
+    {
+      "path": ".oxlintrc.json",
+      "added": 0,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "src/utils/proxy.ts",
+      "added": 1,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "test/bench/bench.test.ts",
+      "added": 1,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "test/happydom.test.ts",
+      "added": 1,
+      "deleted": 1,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 3,
+  "human_deleted": 4,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
