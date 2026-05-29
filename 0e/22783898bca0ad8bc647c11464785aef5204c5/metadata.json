@@ -1,0 +1,43 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "0e22783898bca0ad8bc647c11464785aef5204c5",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081641,
+  "message": "chore(release): v2.0.1-rc.20",
+  "files_changed": [
+    "CHANGELOG.md",
+    "package.json"
+  ],
+  "added": 23,
+  "deleted": 1,
+  "file_changes": [
+    {
+      "path": "CHANGELOG.md",
+      "added": 22,
+      "deleted": 0,
+      "attribution": "human"
+    },
+    {
+      "path": "package.json",
+      "added": 1,
+      "deleted": 1,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 23,
+  "human_deleted": 1,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
