@@ -1,0 +1,43 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "79cabe378e5f070100f7ed6d04134ff7fcb57e88",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081647,
+  "message": "fix(sse): sanitize carriage returns in event stream data and comments",
+  "files_changed": [
+    "src/utils/internal/event-stream.ts",
+    "test/unit/sse.test.ts"
+  ],
+  "added": 30,
+  "deleted": 2,
+  "file_changes": [
+    {
+      "path": "src/utils/internal/event-stream.ts",
+      "added": 2,
+      "deleted": 2,
+      "attribution": "human"
+    },
+    {
+      "path": "test/unit/sse.test.ts",
+      "added": 28,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 30,
+  "human_deleted": 2,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
