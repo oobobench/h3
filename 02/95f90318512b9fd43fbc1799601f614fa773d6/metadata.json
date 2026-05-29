@@ -1,0 +1,57 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "0295f90318512b9fd43fbc1799601f614fa773d6",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081647,
+  "message": "fix(mount): normalize percent-encoded pathname in `requestWithBaseURL`",
+  "files_changed": [
+    "src/event.ts",
+    "src/utils/internal/path.ts",
+    "src/utils/request.ts",
+    "test/mount.test.ts"
+  ],
+  "added": 31,
+  "deleted": 5,
+  "file_changes": [
+    {
+      "path": "src/event.ts",
+      "added": 2,
+      "deleted": 4,
+      "attribution": "human"
+    },
+    {
+      "path": "src/utils/internal/path.ts",
+      "added": 9,
+      "deleted": 0,
+      "attribution": "human"
+    },
+    {
+      "path": "src/utils/request.ts",
+      "added": 2,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "test/mount.test.ts",
+      "added": 18,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 31,
+  "human_deleted": 5,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
