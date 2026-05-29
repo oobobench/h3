@@ -1,0 +1,33 @@
+{
+  "session_id": "71fe2f19-02bb-4361-933c-62c355212bf8",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 51,
+  "output_tokens": 21106,
+  "cache_read_tokens": 2316941,
+  "cache_creation_tokens": 106785,
+  "duration_secs": 168,
+  "tool_calls": 20,
+  "files_touched": [
+    "test/errors.test.ts",
+    "src/response.ts"
+  ],
+  "tool_usage": {
+    "Read": 7,
+    "Bash": 8,
+    "Edit": 3,
+    "Grep": 1
+  },
+  "bash_commands": [
+    "pnpm vitest run test/errors.test.ts 2>&1 | tail -80",
+    "pnpm vitest run 2>&1 | tail -40",
+    "pnpm vitest run 2>&1 | grep -E \"(FAIL|✓|✗)\" | head -50",
+    "git stash && pnpm vitest run test/stream.test.ts test/bench/bundle.test.ts 2>&1 | tail -30",
+    "git stash pop",
+    "git diff src/response.ts test/errors.test.ts",
+    "pnpm vitest run test/errors.test.ts 2>&1 | tail -15",
+    "git log --oneline -5"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
