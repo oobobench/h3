@@ -1,0 +1,43 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "399257cb406fbeda313d88c1e288a15124fc82af",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081645,
+  "message": "fix(cookie): prevent unbounded chunked cookie count",
+  "files_changed": [
+    "src/utils/cookie.ts",
+    "test/cookies.test.ts"
+  ],
+  "added": 46,
+  "deleted": 1,
+  "file_changes": [
+    {
+      "path": "src/utils/cookie.ts",
+      "added": 9,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "test/cookies.test.ts",
+      "added": 37,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 46,
+  "human_deleted": 1,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
