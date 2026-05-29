@@ -1,0 +1,43 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "84bc9bcfda7931019d4c617e560aad1f71c03744",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081642,
+  "message": "chore: update cookie-es",
+  "files_changed": [
+    "package.json",
+    "pnpm-lock.yaml"
+  ],
+  "added": 6,
+  "deleted": 6,
+  "file_changes": [
+    {
+      "path": "package.json",
+      "added": 1,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "added": 5,
+      "deleted": 5,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 6,
+  "human_deleted": 6,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
