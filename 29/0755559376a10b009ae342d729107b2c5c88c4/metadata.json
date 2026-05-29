@@ -1,0 +1,50 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "290755559376a10b009ae342d729107b2c5c88c4",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081643,
+  "message": "build: upgrade mdzilla to 0.2",
+  "files_changed": [
+    "build.config.mjs",
+    "package.json",
+    "pnpm-lock.yaml"
+  ],
+  "added": 16,
+  "deleted": 30,
+  "file_changes": [
+    {
+      "path": "build.config.mjs",
+      "added": 2,
+      "deleted": 6,
+      "attribution": "human"
+    },
+    {
+      "path": "package.json",
+      "added": 1,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "added": 13,
+      "deleted": 23,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 16,
+  "human_deleted": 30,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
