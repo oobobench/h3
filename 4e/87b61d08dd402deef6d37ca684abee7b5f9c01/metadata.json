@@ -1,0 +1,51 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "4e87b61d08dd402deef6d37ca684abee7b5f9c01",
+  "branch": "bench-work",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    },
+    {
+      "name": "claude",
+      "role": "agent"
+    }
+  ],
+  "committed_at": 1780085006,
+  "message": "auto-commit: h3-03-tracing-wrap",
+  "files_changed": [
+    ".oobo/config"
+  ],
+  "added": 6,
+  "deleted": 0,
+  "file_changes": [
+    {
+      "path": ".oobo/config",
+      "added": 6,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 6,
+  "human_deleted": 0,
+  "ai_percentage": 0.0,
+  "session_ids": [
+    "b9999a7b-dcdd-4481-bff9-ff55684bd35b"
+  ],
+  "transparency_mode": "on",
+  "turns": [
+    {
+      "id": "t778faaa43b28703f",
+      "session_id": "b9999a7b-dcdd-4481-bff9-ff55684bd35b",
+      "source": "claude",
+      "turn_index": 0,
+      "tree_hash": "ae024bf8c61f1571cedbc8b07fa5acb6a1c11157"
+    }
+  ]
+}

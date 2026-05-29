@@ -1,0 +1,30 @@
+{
+  "session_id": "b9999a7b-dcdd-4481-bff9-ff55684bd35b",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 39,
+  "output_tokens": 8065,
+  "cache_read_tokens": 1673457,
+  "cache_creation_tokens": 84462,
+  "duration_secs": 72,
+  "tool_calls": 15,
+  "files_touched": [
+    "src/tracing.ts",
+    "test/tracing.test.ts"
+  ],
+  "tool_usage": {
+    "Grep": 1,
+    "Read": 6,
+    "Edit": 3,
+    "Bash": 5
+  },
+  "bash_commands": [
+    "pnpm vitest run test/tracing.test.ts 2>&1 | tail -60",
+    "pnpm lint 2>&1 | tail -30",
+    "git status && echo \"---\" && git diff --stat",
+    "git log --oneline -10",
+    "git add src/tracing.ts test/tracing.test.ts && git commit -m \"$(cat <<'EOF'\nfeat(tracing): add `wrapHandlerWithTracing` for manual handler tracing\n\nCo-Authored-By: Claude Opus 4.7 (1M context) <norepl..."
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
