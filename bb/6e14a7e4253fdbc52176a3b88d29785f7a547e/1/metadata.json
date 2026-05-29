@@ -1,0 +1,30 @@
+{
+  "session_id": "ec08904f-a21d-409a-97f2-b9f04e2a738f",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 34,
+  "output_tokens": 7660,
+  "cache_read_tokens": 1287196,
+  "cache_creation_tokens": 92968,
+  "duration_secs": 66,
+  "tool_calls": 14,
+  "files_touched": [
+    "test/tracing.test.ts",
+    "src/tracing.ts"
+  ],
+  "tool_usage": {
+    "Bash": 6,
+    "Read": 4,
+    "Edit": 3
+  },
+  "bash_commands": [
+    "pnpm vitest run test/tracing.test.ts 2>&1 | tail -80",
+    "pnpm lint 2>&1 | tail -30",
+    "npx oxfmt test/tracing.test.ts 2>&1 | tail -10",
+    "pnpm lint 2>&1 | tail -10",
+    "git status && echo \"---\" && git diff --stat",
+    "git log --oneline -5"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}

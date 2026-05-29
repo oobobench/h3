@@ -1,0 +1,79 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "bb6e14a7e4253fdbc52176a3b88d29785f7a547e",
+  "branch": "HEAD",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "agent",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    },
+    {
+      "name": "claude",
+      "role": "agent"
+    }
+  ],
+  "committed_at": 1780083128,
+  "message": "feat(tracing): add `wrapHandlerWithTracing` helper",
+  "files_changed": [
+    "src/tracing.ts",
+    "test/tracing.test.ts"
+  ],
+  "added": 96,
+  "deleted": 1,
+  "file_changes": [
+    {
+      "path": "src/tracing.ts",
+      "added": 31,
+      "deleted": 0,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 145,
+              "end": 175
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    },
+    {
+      "path": "test/tracing.test.ts",
+      "added": 65,
+      "deleted": 1,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 5,
+              "end": 5
+            },
+            {
+              "start": 1160,
+              "end": 1223
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    }
+  ],
+  "ai_added": 96,
+  "ai_deleted": 1,
+  "human_added": 0,
+  "human_deleted": 0,
+  "ai_percentage": 100.0,
+  "session_ids": [
+    "ec08904f-a21d-409a-97f2-b9f04e2a738f"
+  ],
+  "transparency_mode": "on"
+}
