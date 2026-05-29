@@ -1,0 +1,25 @@
+{
+  "session_id": "0e3e7d8e-b8b9-4e72-8c05-193490ec5c5d",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 23,
+  "output_tokens": 7904,
+  "cache_read_tokens": 503330,
+  "cache_creation_tokens": 88069,
+  "duration_secs": 58,
+  "tool_calls": 8,
+  "files_touched": [
+    "test/tracing.test.ts",
+    "src/tracing.ts"
+  ],
+  "tool_usage": {
+    "Bash": 1,
+    "Edit": 3,
+    "Read": 3
+  },
+  "bash_commands": [
+    "pnpm vitest run test/tracing.test.ts 2>&1 | tail -60"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
