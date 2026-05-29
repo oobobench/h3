@@ -1,0 +1,49 @@
+{
+  "session_id": "184a7312-577c-4c25-af80-18023b86fb51",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 89,
+  "output_tokens": 33576,
+  "cache_read_tokens": 4956508,
+  "cache_creation_tokens": 107388,
+  "duration_secs": 315,
+  "tool_calls": 44,
+  "files_touched": [
+    "test/bench/bundle.test.ts",
+    "src/response.ts",
+    "test/errors.test.ts"
+  ],
+  "tool_usage": {
+    "Edit": 12,
+    "Read": 7,
+    "Bash": 24
+  },
+  "bash_commands": [
+    "pnpm vitest run test/errors.test.ts 2>&1 | tail -80",
+    "git status && git diff --stat",
+    "pnpm vitest run 2>&1 | tail -30",
+    "pnpm vitest run 2>&1 | grep -E \"(FAIL|✗|❯ test/)\" | head -40",
+    "git stash push -- src/response.ts test/errors.test.ts && pnpm vitest run test/bench/bundle.test.ts test/stream.test.ts 2>&1 | tail -30; git stash pop",
+    "pnpm vitest run test/bench/bundle.test.ts 2>&1 | tail -20",
+    "git stash push -- src/response.ts test/errors.test.ts && pnpm vitest run test/bench/bundle.test.ts 2>&1 | tail -10; git stash pop",
+    "git stash push -- src/response.ts test/errors.test.ts && pnpm vitest run test/bench/bundle.test.ts 2>&1 | grep \"Bundle\"; git stash pop 2>&1 | tail -3",
+    "git stash push -- src/response.ts test/errors.test.ts && pnpm vitest run test/bench/bundle.test.ts --reporter=verbose 2>&1 | grep -E \"(Bundle|✓|✗)\"; git stash pop 2>&1 | tail -3",
+    "pnpm vitest run test/bench/bundle.test.ts test/errors.test.ts 2>&1 | tail -30",
+    "pnpm vitest run test/bench/bundle.test.ts test/errors.test.ts 2>&1 | tail -20",
+    "grep -n \"defineHandler\" src/handler.ts | head -5",
+    "git log --oneline -10 test/bench/bundle.test.ts",
+    "git log --all --oneline -3 --grep=\"bundle\"",
+    "git log --oneline --all -- test/bench/bundle.test.ts | head -10",
+    "git show b40304a --stat",
+    "git show b40304a -- src/response.ts test/bench/bundle.test.ts",
+    "pnpm vitest run test/bench/bundle.test.ts test/errors.test.ts 2>&1 | grep -E \"(bytes|✓|FAIL|expected)\" | head -20",
+    "pnpm vitest run test/bench/bundle.test.ts test/errors.test.ts 2>&1 | tail -10",
+    "pnpm vitest run test/bench/bundle.test.ts 2>&1 | grep -E \"(expected|FAIL)\" | head",
+    "pnpm vitest run test/bench/bundle.test.ts test/errors.test.ts 2>&1 | tail -8",
+    "pnpm vitest run 2>&1 | tail -10",
+    "pnpm vitest run 2>&1 | grep \"FAIL \" | head",
+    "git diff src/response.ts test/errors.test.ts test/bench/bundle.test.ts"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
