@@ -1,0 +1,43 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "88ce5cd13202b681b4a11652dd02683647a0d809",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081644,
+  "message": "chore: update deps",
+  "files_changed": [
+    "package.json",
+    "pnpm-lock.yaml"
+  ],
+  "added": 83,
+  "deleted": 83,
+  "file_changes": [
+    {
+      "path": "package.json",
+      "added": 3,
+      "deleted": 3,
+      "attribution": "human"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "added": 80,
+      "deleted": 80,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 83,
+  "human_deleted": 83,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
