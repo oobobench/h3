@@ -1,0 +1,43 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "708a3aad41d8b17955af335a8b1dffac92e09d81",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081644,
+  "message": "fix(body): enforce stream-based body size check regardless of content-length header",
+  "files_changed": [
+    "src/utils/body.ts",
+    "test/unit/body-limit.test.ts"
+  ],
+  "added": 16,
+  "deleted": 1,
+  "file_changes": [
+    {
+      "path": "src/utils/body.ts",
+      "added": 5,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "test/unit/body-limit.test.ts",
+      "added": 11,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 16,
+  "human_deleted": 1,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
