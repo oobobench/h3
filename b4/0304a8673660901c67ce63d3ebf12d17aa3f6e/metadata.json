@@ -1,0 +1,103 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "b40304a8673660901c67ce63d3ebf12d17aa3f6e",
+  "branch": "HEAD",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "agent",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    },
+    {
+      "name": "claude",
+      "role": "agent"
+    }
+  ],
+  "committed_at": 1780083456,
+  "message": "fix(response): coerce thrown numbers and strings to HTTPError",
+  "files_changed": [
+    "src/response.ts",
+    "test/bench/bundle.test.ts",
+    "test/errors.test.ts"
+  ],
+  "added": 47,
+  "deleted": 4,
+  "file_changes": [
+    {
+      "path": "src/response.ts",
+      "added": 10,
+      "deleted": 1,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 17,
+              "end": 17
+            },
+            {
+              "start": 244,
+              "end": 252
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    },
+    {
+      "path": "test/bench/bundle.test.ts",
+      "added": 3,
+      "deleted": 3,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 37,
+              "end": 38
+            },
+            {
+              "start": 53,
+              "end": 53
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    },
+    {
+      "path": "test/errors.test.ts",
+      "added": 34,
+      "deleted": 0,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 143,
+              "end": 176
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    }
+  ],
+  "ai_added": 47,
+  "ai_deleted": 4,
+  "human_added": 0,
+  "human_deleted": 0,
+  "ai_percentage": 100.0,
+  "session_ids": [
+    "e1b4e6db-de22-4a3f-9f84-21d2007ccc2f"
+  ],
+  "transparency_mode": "on"
+}
