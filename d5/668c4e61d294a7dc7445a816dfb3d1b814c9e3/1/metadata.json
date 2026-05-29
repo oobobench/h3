@@ -1,0 +1,32 @@
+{
+  "session_id": "030d789a-d2bb-4ec3-80a4-0511ddda80b8",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 48,
+  "output_tokens": 30374,
+  "cache_read_tokens": 1545662,
+  "cache_creation_tokens": 119707,
+  "duration_secs": 209,
+  "tool_calls": 19,
+  "files_touched": [
+    "src/response.ts",
+    "test/errors.test.ts"
+  ],
+  "tool_usage": {
+    "Read": 7,
+    "Edit": 3,
+    "Grep": 1,
+    "Bash": 7
+  },
+  "tool_failures": 1,
+  "bash_commands": [
+    "git stash && pnpm vitest run test/errors.test.ts 2>&1 | tail -20",
+    "git diff HEAD src/error.ts 2>&1",
+    "git stash pop && git diff HEAD -- src/error.ts src/response.ts test/errors.test.ts 2>&1 | head -80",
+    "pnpm vitest run test/errors.test.ts 2>&1",
+    "git add src/response.ts src/error.ts test/errors.test.ts && git status",
+    "git commit -m \"$(cat <<'EOF'\nfix(response): coerce non-Error thrown values into HTTPError\n\nWhen a handler throws a number or string (not an Error instance), the\nvalue was previously indistinguishable ..."
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
