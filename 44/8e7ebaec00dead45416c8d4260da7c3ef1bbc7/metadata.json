@@ -1,0 +1,43 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "448e7ebaec00dead45416c8d4260da7c3ef1bbc7",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081646,
+  "message": "docs: improve security notes about proxy utils",
+  "files_changed": [
+    "docs/2.utils/5.proxy.md",
+    "src/utils/proxy.ts"
+  ],
+  "added": 35,
+  "deleted": 0,
+  "file_changes": [
+    {
+      "path": "docs/2.utils/5.proxy.md",
+      "added": 12,
+      "deleted": 0,
+      "attribution": "human"
+    },
+    {
+      "path": "src/utils/proxy.ts",
+      "added": 23,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 35,
+  "human_deleted": 0,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
