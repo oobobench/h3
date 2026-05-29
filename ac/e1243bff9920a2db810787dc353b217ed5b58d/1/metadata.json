@@ -1,0 +1,22 @@
+{
+  "session_id": "cfeba63e-1ead-4577-a423-48a7d645a28b",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 13,
+  "output_tokens": 457,
+  "cache_read_tokens": 86723,
+  "cache_creation_tokens": 23737,
+  "duration_secs": 5,
+  "tool_calls": 2,
+  "files_touched": [
+    "test123.txt",
+    "test/errors.test.ts",
+    "test/bench/bundle.test.ts",
+    "src/response.ts"
+  ],
+  "tool_usage": {
+    "Write": 1
+  },
+  "is_subagent": false,
+  "is_estimated": false
+}
