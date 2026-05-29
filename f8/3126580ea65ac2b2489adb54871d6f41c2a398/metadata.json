@@ -1,0 +1,56 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "f83126580ea65ac2b2489adb54871d6f41c2a398",
+  "branch": "HEAD",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "agent",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    },
+    {
+      "name": "claude",
+      "role": "agent"
+    }
+  ],
+  "committed_at": 1780084531,
+  "message": "test",
+  "files_changed": [
+    "foo.txt"
+  ],
+  "added": 1,
+  "deleted": 0,
+  "file_changes": [
+    {
+      "path": "foo.txt",
+      "added": 1,
+      "deleted": 0,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 1,
+              "end": 1
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    }
+  ],
+  "ai_added": 1,
+  "ai_deleted": 0,
+  "human_added": 0,
+  "human_deleted": 0,
+  "ai_percentage": 100.0,
+  "session_ids": [
+    "c2db1cd4-ec12-486f-9f65-df1b92c96b52",
+    "06d05ca0-e20d-4263-8dd6-39314e44f1e9"
+  ],
+  "transparency_mode": "on"
+}
