@@ -1,0 +1,79 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "3454382f68a1660cd4c071d6c18d120fad272b4d",
+  "branch": "bench-work",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "agent",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    },
+    {
+      "name": "claude",
+      "role": "agent"
+    }
+  ],
+  "committed_at": 1780089524,
+  "message": "feat(tracing): add wrapHandlerWithTracing for manual handler tracing",
+  "files_changed": [
+    "src/tracing.ts",
+    "test/tracing.test.ts"
+  ],
+  "added": 94,
+  "deleted": 1,
+  "file_changes": [
+    {
+      "path": "src/tracing.ts",
+      "added": 28,
+      "deleted": 0,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 31,
+              "end": 58
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    },
+    {
+      "path": "test/tracing.test.ts",
+      "added": 66,
+      "deleted": 1,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 5,
+              "end": 5
+            },
+            {
+              "start": 1160,
+              "end": 1224
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    }
+  ],
+  "ai_added": 94,
+  "ai_deleted": 1,
+  "human_added": 0,
+  "human_deleted": 0,
+  "ai_percentage": 100.0,
+  "session_ids": [
+    "0a4d9534-1f08-43e9-a0b9-ab6ecb000d7c"
+  ],
+  "transparency_mode": "on"
+}
