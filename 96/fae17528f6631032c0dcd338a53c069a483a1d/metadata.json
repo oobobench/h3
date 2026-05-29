@@ -1,0 +1,64 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "96fae17528f6631032c0dcd338a53c069a483a1d",
+  "branch": "HEAD",
+  "author": "Wind <hi@productdevbook.com>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Wind <hi@productdevbook.com>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081648,
+  "message": "feat: add redirectBack utility (#1329)",
+  "files_changed": [
+    "docs/2.utils/2.response.md",
+    "src/index.ts",
+    "src/utils/response.ts",
+    "test/unit/package.test.ts",
+    "test/utils.test.ts"
+  ],
+  "added": 131,
+  "deleted": 1,
+  "file_changes": [
+    {
+      "path": "docs/2.utils/2.response.md",
+      "added": 19,
+      "deleted": 0,
+      "attribution": "human"
+    },
+    {
+      "path": "src/index.ts",
+      "added": 8,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "src/utils/response.ts",
+      "added": 39,
+      "deleted": 0,
+      "attribution": "human"
+    },
+    {
+      "path": "test/unit/package.test.ts",
+      "added": 1,
+      "deleted": 0,
+      "attribution": "human"
+    },
+    {
+      "path": "test/utils.test.ts",
+      "added": 64,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 131,
+  "human_deleted": 1,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
