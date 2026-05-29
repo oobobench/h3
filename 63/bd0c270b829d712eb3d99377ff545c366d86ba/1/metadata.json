@@ -1,0 +1,39 @@
+{
+  "session_id": "e0982da7-1b41-4e42-871b-a1f4ac1ed852",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 63,
+  "output_tokens": 19460,
+  "cache_read_tokens": 1910150,
+  "cache_creation_tokens": 146936,
+  "duration_secs": 213,
+  "tool_calls": 33,
+  "files_touched": [
+    "test/unit/sse.test.ts",
+    ".oobo/analyze_transcripts.py",
+    "src/utils/internal/event-stream.ts"
+  ],
+  "tool_usage": {
+    "Edit": 2,
+    "Bash": 8,
+    "ToolSearch": 1,
+    "Read": 8,
+    "Write": 1,
+    "Skill": 2,
+    "Agent": 1
+  },
+  "tool_failures": 2,
+  "subagent_count": 1,
+  "bash_commands": [
+    "git status",
+    "ls .claude/ 2>/dev/null || echo \"No .claude directory\"",
+    "ls .claude/ 2>/dev/null || echo \"No .claude directory exists yet\"",
+    "cat package.json",
+    "ls ",
+    "ls ~/.claude/projects/-root-bench-repos-h3/ 2>/dev/null | tail -5",
+    "ls -t ~/.claude/projects/-root-bench-repos-h3/*.jsonl | head -10",
+    "wc -l ~/.claude/projects/-root-bench-repos-h3/*.jsonl 2>/dev/null | sort -rn | head -10"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}

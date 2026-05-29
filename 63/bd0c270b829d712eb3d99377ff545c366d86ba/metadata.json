@@ -1,0 +1,111 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "63bd0c270b829d712eb3d99377ff545c366d86ba",
+  "branch": "bench-work",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    },
+    {
+      "name": "claude",
+      "role": "agent"
+    }
+  ],
+  "committed_at": 1780088493,
+  "message": "auto-commit: h3-02-eventstream-cancel",
+  "files_changed": [
+    ".oobo/analyze_transcripts.py",
+    ".oobo/config",
+    "src/utils/internal/event-stream.ts",
+    "test/unit/sse.test.ts"
+  ],
+  "added": 85,
+  "deleted": 1,
+  "file_changes": [
+    {
+      "path": ".oobo/analyze_transcripts.py",
+      "added": 60,
+      "deleted": 0,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 1,
+              "end": 60
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    },
+    {
+      "path": ".oobo/config",
+      "added": 6,
+      "deleted": 0,
+      "attribution": "human"
+    },
+    {
+      "path": "src/utils/internal/event-stream.ts",
+      "added": 1,
+      "deleted": 1,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 24,
+              "end": 24
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    },
+    {
+      "path": "test/unit/sse.test.ts",
+      "added": 18,
+      "deleted": 0,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 106,
+              "end": 123
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    }
+  ],
+  "ai_added": 79,
+  "ai_deleted": 1,
+  "human_added": 6,
+  "human_deleted": 0,
+  "ai_percentage": 93.02325581395348,
+  "session_ids": [
+    "e0982da7-1b41-4e42-871b-a1f4ac1ed852"
+  ],
+  "transparency_mode": "on",
+  "turns": [
+    {
+      "id": "te0d1afa5f4d9a5ac",
+      "session_id": "e0982da7-1b41-4e42-871b-a1f4ac1ed852",
+      "source": "claude",
+      "turn_index": 0,
+      "tree_hash": "e5111a649d654d7ff70c68ddd84c73669ba463bc"
+    }
+  ]
+}
