@@ -1,0 +1,95 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "9cee6f35d2e5c232637767c17df4709ae7335987",
+  "branch": "bench-work",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    },
+    {
+      "name": "claude",
+      "role": "agent"
+    }
+  ],
+  "committed_at": 1780089905,
+  "message": "auto-commit: h3-03-tracing-wrap",
+  "files_changed": [
+    ".oobo/config",
+    "src/tracing.ts",
+    "test/tracing.test.ts"
+  ],
+  "added": 80,
+  "deleted": 1,
+  "file_changes": [
+    {
+      "path": ".oobo/config",
+      "added": 6,
+      "deleted": 0,
+      "attribution": "human"
+    },
+    {
+      "path": "src/tracing.ts",
+      "added": 27,
+      "deleted": 0,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 145,
+              "end": 171
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    },
+    {
+      "path": "test/tracing.test.ts",
+      "added": 47,
+      "deleted": 1,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 5,
+              "end": 5
+            },
+            {
+              "start": 1160,
+              "end": 1205
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    }
+  ],
+  "ai_added": 74,
+  "ai_deleted": 1,
+  "human_added": 6,
+  "human_deleted": 0,
+  "ai_percentage": 92.5925925925926,
+  "session_ids": [
+    "9c5e0848-dc37-4ba1-bdf7-4be158e45808"
+  ],
+  "transparency_mode": "on",
+  "turns": [
+    {
+      "id": "t69a53ef102217d39",
+      "session_id": "9c5e0848-dc37-4ba1-bdf7-4be158e45808",
+      "source": "claude",
+      "turn_index": 0,
+      "tree_hash": "41deb52f77f17b41f7ad16457c6be25143d7c349"
+    }
+  ]
+}
