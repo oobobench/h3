@@ -1,0 +1,20 @@
+{
+  "session_id": "5248b819-f1bb-4eae-a258-8cbe421573d0",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 15,
+  "output_tokens": 1102,
+  "cache_read_tokens": 157564,
+  "cache_creation_tokens": 46816,
+  "duration_secs": 11,
+  "tool_calls": 3,
+  "files_touched": [
+    "src/utils/internal/event-stream.ts"
+  ],
+  "tool_usage": {
+    "Edit": 1,
+    "Read": 2
+  },
+  "is_subagent": false,
+  "is_estimated": false
+}
