@@ -1,0 +1,27 @@
+{
+  "session_id": "56fb8e69-239d-4954-9e17-93975dddb8d5",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 45,
+  "output_tokens": 16338,
+  "cache_read_tokens": 1592521,
+  "cache_creation_tokens": 105344,
+  "duration_secs": 128,
+  "tool_calls": 21,
+  "files_touched": [
+    "test/tracing.test.ts",
+    "src/tracing.ts"
+  ],
+  "tool_usage": {
+    "Bash": 3,
+    "Edit": 3,
+    "Read": 5
+  },
+  "bash_commands": [
+    "git diff --stat && git status",
+    "git status",
+    "git log --oneline -3"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}

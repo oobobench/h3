@@ -1,0 +1,95 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "b46dcfd2780238adad6f241e4726783e9e4b44a9",
+  "branch": "HEAD",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    },
+    {
+      "name": "claude",
+      "role": "agent"
+    }
+  ],
+  "committed_at": 1780088629,
+  "message": "auto-commit: h3-03-tracing-wrap",
+  "files_changed": [
+    ".oobo/config",
+    "src/tracing.ts",
+    "test/tracing.test.ts"
+  ],
+  "added": 82,
+  "deleted": 1,
+  "file_changes": [
+    {
+      "path": ".oobo/config",
+      "added": 6,
+      "deleted": 0,
+      "attribution": "human"
+    },
+    {
+      "path": "src/tracing.ts",
+      "added": 29,
+      "deleted": 0,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 31,
+              "end": 59
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    },
+    {
+      "path": "test/tracing.test.ts",
+      "added": 47,
+      "deleted": 1,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 5,
+              "end": 5
+            },
+            {
+              "start": 1160,
+              "end": 1205
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    }
+  ],
+  "ai_added": 76,
+  "ai_deleted": 1,
+  "human_added": 6,
+  "human_deleted": 0,
+  "ai_percentage": 92.7710843373494,
+  "session_ids": [
+    "56fb8e69-239d-4954-9e17-93975dddb8d5"
+  ],
+  "transparency_mode": "on",
+  "turns": [
+    {
+      "id": "t324154cddfc34b5f",
+      "session_id": "56fb8e69-239d-4954-9e17-93975dddb8d5",
+      "source": "claude",
+      "turn_index": 0,
+      "tree_hash": "ab344b80f62d74015952daba6d64fa04eece8b5a"
+    }
+  ]
+}
