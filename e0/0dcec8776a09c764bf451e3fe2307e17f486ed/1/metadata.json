@@ -1,0 +1,29 @@
+{
+  "session_id": "a6d08025-3727-4149-8cb5-a633dbbd8d21",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 59,
+  "output_tokens": 12783,
+  "cache_read_tokens": 1302451,
+  "cache_creation_tokens": 66435,
+  "duration_secs": 97,
+  "tool_calls": 21,
+  "files_touched": [
+    "src/utils/internal/event-stream.ts",
+    "test/unit/sse.test.ts"
+  ],
+  "tool_usage": {
+    "Bash": 3,
+    "mcp__oobo__search": 2,
+    "Edit": 2,
+    "ToolSearch": 1,
+    "Read": 2
+  },
+  "bash_commands": [
+    "git diff",
+    "git status",
+    "git status --short"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
