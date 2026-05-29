@@ -1,0 +1,57 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "fe9477f0e4e25cba6455ad0e88c6d7476bfc8d40",
+  "branch": "HEAD",
+  "author": "Wind <hi@productdevbook.com>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Wind <hi@productdevbook.com>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081648,
+  "message": "feat: add `removeRoute` (#1331)",
+  "files_changed": [
+    "src/index.ts",
+    "src/utils/route.ts",
+    "test/router.test.ts",
+    "test/unit/package.test.ts"
+  ],
+  "added": 78,
+  "deleted": 3,
+  "file_changes": [
+    {
+      "path": "src/index.ts",
+      "added": 2,
+      "deleted": 2,
+      "attribution": "human"
+    },
+    {
+      "path": "src/utils/route.ts",
+      "added": 30,
+      "deleted": 0,
+      "attribution": "human"
+    },
+    {
+      "path": "test/router.test.ts",
+      "added": 45,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "test/unit/package.test.ts",
+      "added": 1,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 78,
+  "human_deleted": 3,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
