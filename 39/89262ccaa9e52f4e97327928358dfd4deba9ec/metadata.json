@@ -1,0 +1,75 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "3989262ccaa9e52f4e97327928358dfd4deba9ec",
+  "branch": "bench-work",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "agent",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    },
+    {
+      "name": "claude",
+      "role": "agent"
+    }
+  ],
+  "committed_at": 1780089453,
+  "message": "fix(event-stream): absorb unhandled rejection when readable is canceled by client",
+  "files_changed": [
+    "src/utils/internal/event-stream.ts",
+    "test/unit/sse.test.ts"
+  ],
+  "added": 24,
+  "deleted": 3,
+  "file_changes": [
+    {
+      "path": "src/utils/internal/event-stream.ts",
+      "added": 4,
+      "deleted": 3,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 24,
+              "end": 27
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    },
+    {
+      "path": "test/unit/sse.test.ts",
+      "added": 20,
+      "deleted": 0,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 196,
+              "end": 215
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    }
+  ],
+  "ai_added": 24,
+  "ai_deleted": 3,
+  "human_added": 0,
+  "human_deleted": 0,
+  "ai_percentage": 100.0,
+  "session_ids": [
+    "2b56f013-2691-4206-878f-e9288eb962ca"
+  ],
+  "transparency_mode": "on"
+}

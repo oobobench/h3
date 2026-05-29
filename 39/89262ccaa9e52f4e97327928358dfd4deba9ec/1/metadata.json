@@ -1,0 +1,29 @@
+{
+  "session_id": "2b56f013-2691-4206-878f-e9288eb962ca",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 35,
+  "output_tokens": 30544,
+  "cache_read_tokens": 982167,
+  "cache_creation_tokens": 102072,
+  "duration_secs": 180,
+  "tool_calls": 13,
+  "files_touched": [
+    "src/utils/internal/event-stream.ts",
+    "test/unit/sse.test.ts"
+  ],
+  "tool_usage": {
+    "Bash": 5,
+    "Edit": 3,
+    "Read": 3
+  },
+  "tool_failures": 1,
+  "bash_commands": [
+    "git stash && pnpm vitest run test/unit/sse.test.ts 2>&1 | tail -20",
+    "git stash pop",
+    "pnpm vitest run test/unit/sse.test.ts 2>&1",
+    "git diff src/utils/internal/event-stream.ts test/unit/sse.test.ts"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
