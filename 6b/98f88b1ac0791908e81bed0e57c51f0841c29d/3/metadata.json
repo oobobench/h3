@@ -1,0 +1,26 @@
+{
+  "session_id": "dc2f9791-0820-47bb-b522-1244c1eef065",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 59,
+  "output_tokens": 28825,
+  "cache_read_tokens": 1802876,
+  "cache_creation_tokens": 97806,
+  "duration_secs": 195,
+  "tool_calls": 22,
+  "files_touched": [
+    "src/response.ts"
+  ],
+  "tool_usage": {
+    "Read": 4,
+    "Bash": 2,
+    "ToolSearch": 2,
+    "mcp__oobo__search": 1
+  },
+  "bash_commands": [
+    "ls -la src/response.ts",
+    "echo hi"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}

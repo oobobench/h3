@@ -1,0 +1,13 @@
+{
+  "session_id": "7757fbd4-8fe5-4979-b0ba-456c2fe5f770",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 653,
+  "output_tokens": 33,
+  "duration_secs": 0,
+  "files_touched": [
+    "src/response.ts"
+  ],
+  "is_subagent": false,
+  "is_estimated": true
+}
