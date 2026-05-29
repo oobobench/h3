@@ -1,0 +1,26 @@
+{
+  "session_id": "116e0eea-e1ad-44ed-99cd-12449a16e8ec",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 34,
+  "output_tokens": 19808,
+  "cache_read_tokens": 895631,
+  "cache_creation_tokens": 90184,
+  "duration_secs": 123,
+  "tool_calls": 11,
+  "files_touched": [
+    "src/response.ts",
+    "test/errors.test.ts"
+  ],
+  "tool_usage": {
+    "Bash": 1,
+    "Edit": 2,
+    "Read": 6,
+    "Grep": 1
+  },
+  "bash_commands": [
+    "pnpm vitest run test/errors.test.ts 2>&1"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
