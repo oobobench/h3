@@ -1,0 +1,64 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "e87ceca3207fa12463b3ff7da2c8dbc948759054",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081645,
+  "message": "build: move docs to dist",
+  "files_changed": [
+    ".gitignore",
+    "bin/h3.mjs",
+    "build.config.mjs",
+    "package.json",
+    "skills/h3/SKILL.md"
+  ],
+  "added": 4,
+  "deleted": 17,
+  "file_changes": [
+    {
+      "path": ".gitignore",
+      "added": 0,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "bin/h3.mjs",
+      "added": 1,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "build.config.mjs",
+      "added": 2,
+      "deleted": 3,
+      "attribution": "human"
+    },
+    {
+      "path": "package.json",
+      "added": 1,
+      "deleted": 2,
+      "attribution": "human"
+    },
+    {
+      "path": "skills/h3/SKILL.md",
+      "added": 0,
+      "deleted": 10,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 4,
+  "human_deleted": 17,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
