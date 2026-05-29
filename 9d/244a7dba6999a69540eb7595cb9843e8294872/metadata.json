@@ -1,0 +1,57 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "9d244a7dba6999a69540eb7595cb9843e8294872",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081643,
+  "message": "refactor: upgrade cookie-es to v3",
+  "files_changed": [
+    "package.json",
+    "pnpm-lock.yaml",
+    "src/utils/cookie.ts",
+    "test/cookies.test.ts"
+  ],
+  "added": 312,
+  "deleted": 12,
+  "file_changes": [
+    {
+      "path": "package.json",
+      "added": 1,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "added": 5,
+      "deleted": 5,
+      "attribution": "human"
+    },
+    {
+      "path": "src/utils/cookie.ts",
+      "added": 10,
+      "deleted": 6,
+      "attribution": "human"
+    },
+    {
+      "path": "test/cookies.test.ts",
+      "added": 296,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 312,
+  "human_deleted": 12,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
