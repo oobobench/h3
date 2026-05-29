@@ -1,0 +1,29 @@
+{
+  "session_id": "2b3b90a5-c009-4ba0-93a2-01ab59edbfe9",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 46,
+  "output_tokens": 33253,
+  "cache_read_tokens": 1557726,
+  "cache_creation_tokens": 91285,
+  "duration_secs": 224,
+  "tool_calls": 19,
+  "files_touched": [
+    "src/response.ts",
+    "test/errors.test.ts"
+  ],
+  "tool_usage": {
+    "Read": 7,
+    "Agent": 1,
+    "Bash": 3,
+    "Edit": 2
+  },
+  "subagent_count": 1,
+  "bash_commands": [
+    "git diff",
+    "git status",
+    "git status --short"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
