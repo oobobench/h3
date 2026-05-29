@@ -1,0 +1,91 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "de3afa52cd2cd2b2d335fdeed3fa55cf1ef7185b",
+  "branch": "bench-work",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    },
+    {
+      "name": "claude",
+      "role": "agent"
+    }
+  ],
+  "committed_at": 1780089650,
+  "message": "auto-commit: h3-01-coerce-error",
+  "files_changed": [
+    ".oobo/config",
+    "src/response.ts",
+    "test/errors.test.ts"
+  ],
+  "added": 42,
+  "deleted": 1,
+  "file_changes": [
+    {
+      "path": ".oobo/config",
+      "added": 6,
+      "deleted": 0,
+      "attribution": "human"
+    },
+    {
+      "path": "src/response.ts",
+      "added": 11,
+      "deleted": 1,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 17,
+              "end": 27
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    },
+    {
+      "path": "test/errors.test.ts",
+      "added": 25,
+      "deleted": 0,
+      "attribution": "ai",
+      "agent": "claude",
+      "line_attributions": [
+        {
+          "author": "ai",
+          "ranges": [
+            {
+              "start": 143,
+              "end": 167
+            }
+          ],
+          "agent": "claude"
+        }
+      ]
+    }
+  ],
+  "ai_added": 36,
+  "ai_deleted": 1,
+  "human_added": 6,
+  "human_deleted": 0,
+  "ai_percentage": 86.04651162790698,
+  "session_ids": [
+    "9937d0a4-af00-4308-bdaa-bf25b512975e"
+  ],
+  "transparency_mode": "on",
+  "turns": [
+    {
+      "id": "tf0708e8bbd94f754",
+      "session_id": "9937d0a4-af00-4308-bdaa-bf25b512975e",
+      "source": "claude",
+      "turn_index": 0,
+      "tree_hash": "f91368ec4036e9f5fea19a9cb22373525ae68bad"
+    }
+  ]
+}

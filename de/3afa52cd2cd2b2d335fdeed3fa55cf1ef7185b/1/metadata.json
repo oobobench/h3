@@ -1,0 +1,27 @@
+{
+  "session_id": "9937d0a4-af00-4308-bdaa-bf25b512975e",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 52,
+  "output_tokens": 17387,
+  "cache_read_tokens": 1107709,
+  "cache_creation_tokens": 143694,
+  "duration_secs": 113,
+  "tool_calls": 15,
+  "files_touched": [
+    "src/response.ts",
+    "test/errors.test.ts"
+  ],
+  "tool_usage": {
+    "Bash": 1,
+    "mcp__oobo__search": 3,
+    "Read": 3,
+    "ToolSearch": 1,
+    "Edit": 2
+  },
+  "bash_commands": [
+    "git diff"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
