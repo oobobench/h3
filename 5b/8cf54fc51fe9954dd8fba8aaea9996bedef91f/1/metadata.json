@@ -1,0 +1,35 @@
+{
+  "session_id": "71fe2f19-02bb-4361-933c-62c355212bf8",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 53,
+  "output_tokens": 21451,
+  "cache_read_tokens": 2464605,
+  "cache_creation_tokens": 107378,
+  "duration_secs": 175,
+  "tool_calls": 21,
+  "files_touched": [
+    "src/response.ts",
+    "test/errors.test.ts"
+  ],
+  "tool_usage": {
+    "Grep": 1,
+    "Edit": 3,
+    "Bash": 10,
+    "Read": 7
+  },
+  "bash_commands": [
+    "pnpm vitest run test/errors.test.ts 2>&1 | tail -80",
+    "pnpm vitest run 2>&1 | tail -40",
+    "pnpm vitest run 2>&1 | grep -E \"(FAIL|✓|✗)\" | head -50",
+    "git stash && pnpm vitest run test/stream.test.ts test/bench/bundle.test.ts 2>&1 | tail -30",
+    "git stash pop",
+    "git diff src/response.ts test/errors.test.ts",
+    "pnpm vitest run test/errors.test.ts 2>&1 | tail -15",
+    "git log --oneline -5",
+    "git add src/response.ts test/errors.test.ts && git commit -m \"$(cat <<'EOF'\nfix(response): coerce thrown non-Error values to HTTPError\n\nWhen a handler throws a number or string (sync or async), wrap i...",
+    "git status"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
