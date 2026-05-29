@@ -1,0 +1,43 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "05312b0ead01e760b46ff07fd3da21742613fa07",
+  "branch": "HEAD",
+  "author": "Daniel Roe <daniel@roe.dev>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Daniel Roe <daniel@roe.dev>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081641,
+  "message": "fix(setCookie): handle `encode` and `stringify` serialize options (#1377)",
+  "files_changed": [
+    "src/utils/cookie.ts",
+    "test/cookies.test.ts"
+  ],
+  "added": 11,
+  "deleted": 1,
+  "file_changes": [
+    {
+      "path": "src/utils/cookie.ts",
+      "added": 2,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "test/cookies.test.ts",
+      "added": 9,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 11,
+  "human_deleted": 1,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
