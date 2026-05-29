@@ -1,0 +1,28 @@
+{
+  "session_id": "0a4d9534-1f08-43e9-a0b9-ab6ecb000d7c",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 28,
+  "output_tokens": 6357,
+  "cache_read_tokens": 718930,
+  "cache_creation_tokens": 88738,
+  "duration_secs": 68,
+  "tool_calls": 10,
+  "files_touched": [
+    "test/tracing.test.ts",
+    "src/tracing.ts"
+  ],
+  "tool_usage": {
+    "Read": 3,
+    "Bash": 3,
+    "Grep": 1,
+    "Edit": 3
+  },
+  "bash_commands": [
+    "pnpm vitest run test/tracing.test.ts 2>&1 | tail -50",
+    "git add src/tracing.ts test/tracing.test.ts && git diff --staged --stat",
+    "git commit -m \"$(cat <<'EOF'\nfeat(tracing): add wrapHandlerWithTracing for manual handler tracing\n\nExports a standalone `wrapHandlerWithTracing` function that wraps an\nindividual EventHandler with `h3..."
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
