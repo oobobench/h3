@@ -1,0 +1,26 @@
+{
+  "session_id": "c2db1cd4-ec12-486f-9f65-df1b92c96b52",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 14,
+  "output_tokens": 415,
+  "cache_read_tokens": 123677,
+  "cache_creation_tokens": 24265,
+  "duration_secs": 8,
+  "tool_calls": 2,
+  "files_touched": [
+    "test/errors.test.ts",
+    "test/bench/bundle.test.ts",
+    "src/response.ts",
+    "foo.txt"
+  ],
+  "tool_usage": {
+    "Write": 1,
+    "Bash": 1
+  },
+  "bash_commands": [
+    "git add foo.txt && git commit -m test"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}

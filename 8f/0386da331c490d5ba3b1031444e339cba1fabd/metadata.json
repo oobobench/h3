@@ -1,0 +1,69 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "8f0386da331c490d5ba3b1031444e339cba1fabd",
+  "branch": "HEAD",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "agent",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    },
+    {
+      "name": "claude",
+      "role": "agent"
+    }
+  ],
+  "committed_at": 1780084544,
+  "message": "fix(response): coerce non-Error thrown values into HTTPError",
+  "files_changed": [
+    "src/response.ts",
+    "test/bench/bundle.test.ts",
+    "test/errors.test.ts"
+  ],
+  "added": 45,
+  "deleted": 4,
+  "file_changes": [
+    {
+      "path": "src/response.ts",
+      "added": 7,
+      "deleted": 1,
+      "attribution": "ai",
+      "agent": "claude"
+    },
+    {
+      "path": "test/bench/bundle.test.ts",
+      "added": 3,
+      "deleted": 3,
+      "attribution": "ai",
+      "agent": "claude"
+    },
+    {
+      "path": "test/errors.test.ts",
+      "added": 35,
+      "deleted": 0,
+      "attribution": "ai",
+      "agent": "claude"
+    }
+  ],
+  "ai_added": 45,
+  "ai_deleted": 4,
+  "human_added": 0,
+  "human_deleted": 0,
+  "ai_percentage": 100.0,
+  "session_ids": [
+    "06d05ca0-e20d-4263-8dd6-39314e44f1e9",
+    "c2db1cd4-ec12-486f-9f65-df1b92c96b52"
+  ],
+  "transparency_mode": "on",
+  "turns": [
+    {
+      "id": "tc79380ffa6f4e00d",
+      "session_id": "c2db1cd4-ec12-486f-9f65-df1b92c96b52",
+      "source": "claude",
+      "turn_index": 0,
+      "tree_hash": "da7aff7eb9559dbab437527cbb3bc244b2e9b5ec"
+    }
+  ]
+}

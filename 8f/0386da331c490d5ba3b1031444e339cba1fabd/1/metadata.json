@@ -1,0 +1,45 @@
+{
+  "session_id": "06d05ca0-e20d-4263-8dd6-39314e44f1e9",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 81,
+  "output_tokens": 35314,
+  "cache_read_tokens": 4773242,
+  "cache_creation_tokens": 117066,
+  "duration_secs": 320,
+  "tool_calls": 41,
+  "files_touched": [
+    "test/errors.test.ts",
+    "test/bench/bundle.test.ts",
+    "src/response.ts",
+    "foo.txt"
+  ],
+  "tool_usage": {
+    "Grep": 3,
+    "Bash": 18,
+    "Edit": 7,
+    "Read": 11
+  },
+  "bash_commands": [
+    "pnpm vitest run test/errors.test.ts 2>&1 | tail -80",
+    "pnpm vitest run 2>&1 | tail -40",
+    "pnpm vitest run 2>&1 | grep -E \"(FAIL|✗|×)\" | head -30",
+    "git stash && pnpm vitest run test/stream.test.ts test/app.test.ts 2>&1 | tail -20",
+    "git stash pop",
+    "pnpm vitest run test/app.test.ts 2>&1 | tail -30",
+    "pnpm vitest run test/app.test.ts test/errors.test.ts 2>&1 | tail -20",
+    "git stash && pnpm vitest run test/bench/bundle.test.ts 2>&1 | tail -20 && git stash pop",
+    "pnpm vitest run test/bench/bundle.test.ts 2>&1 | tail -30",
+    "pnpm vitest run test/bench/bundle.test.ts test/errors.test.ts test/app.test.ts 2>&1 | tail -15",
+    "pnpm vitest run test/bench/bundle.test.ts 2>&1 | tail -25",
+    "pnpm vitest run test/bench/bundle.test.ts 2>&1 | tail -20",
+    "pnpm vitest run 2>&1 | tail -10",
+    "pnpm vitest run 2>&1 | grep -E \"FAIL \" | head -20",
+    "git status",
+    "git add src/response.ts test/errors.test.ts test/bench/bundle.test.ts && git status",
+    "git diff --cached src/response.ts",
+    "git log --oneline -5"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
