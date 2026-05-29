@@ -1,0 +1,50 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "7ccc9e250164a1a08d31571e99cd2cbc7ab201e6",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081646,
+  "message": "fix(mount): enforce path segment boundary in `startsWith` check",
+  "files_changed": [
+    "src/h3.ts",
+    "src/utils/internal/path.ts",
+    "test/mount.test.ts"
+  ],
+  "added": 29,
+  "deleted": 2,
+  "file_changes": [
+    {
+      "path": "src/h3.ts",
+      "added": 4,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "src/utils/internal/path.ts",
+      "added": 1,
+      "deleted": 1,
+      "attribution": "human"
+    },
+    {
+      "path": "test/mount.test.ts",
+      "added": 24,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 29,
+  "human_deleted": 2,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
