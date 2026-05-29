@@ -1,0 +1,27 @@
+{
+  "session_id": "116e0eea-e1ad-44ed-99cd-12449a16e8ec",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 35,
+  "output_tokens": 20005,
+  "cache_read_tokens": 942158,
+  "cache_creation_tokens": 90553,
+  "duration_secs": 128,
+  "tool_calls": 11,
+  "files_touched": [
+    "src/response.ts",
+    "test/errors.test.ts"
+  ],
+  "tool_usage": {
+    "Read": 6,
+    "Bash": 2,
+    "Edit": 2,
+    "Grep": 1
+  },
+  "bash_commands": [
+    "pnpm vitest run test/errors.test.ts 2>&1",
+    "git add src/response.ts test/errors.test.ts && git commit -m \"$(cat <<'EOF'\nfix(response): coerce thrown numbers and strings to HTTPError\n\nWhen a handler throws a non-Error value (number or string), i..."
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
