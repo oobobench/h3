@@ -1,0 +1,43 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "8e9993fd43d7c25c72679508bbbec23db0cbe570",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081647,
+  "message": "fix(static): prevent path traversal via double-encoded dot segments",
+  "files_changed": [
+    "src/utils/internal/path.ts",
+    "test/static.test.ts"
+  ],
+  "added": 15,
+  "deleted": 6,
+  "file_changes": [
+    {
+      "path": "src/utils/internal/path.ts",
+      "added": 6,
+      "deleted": 6,
+      "attribution": "human"
+    },
+    {
+      "path": "test/static.test.ts",
+      "added": 9,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 15,
+  "human_deleted": 6,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
