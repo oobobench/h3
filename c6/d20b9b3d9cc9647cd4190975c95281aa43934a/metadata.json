@@ -1,0 +1,42 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "c6d20b9b3d9cc9647cd4190975c95281aa43934a",
+  "branch": "bench-work",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    },
+    {
+      "name": "claude",
+      "role": "agent"
+    }
+  ],
+  "committed_at": 1780086322,
+  "message": "auto-commit: h3-01-coerce-error",
+  "files_changed": [
+    ".oobo/config"
+  ],
+  "added": 6,
+  "deleted": 0,
+  "file_changes": [
+    {
+      "path": ".oobo/config",
+      "added": 6,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 6,
+  "human_deleted": 0,
+  "ai_percentage": 0.0,
+  "session_ids": [
+    "755e3d0b-75ea-42b5-9f1e-74bb93adb27b"
+  ],
+  "transparency_mode": "on"
+}

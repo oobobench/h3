@@ -1,0 +1,28 @@
+{
+  "session_id": "755e3d0b-75ea-42b5-9f1e-74bb93adb27b",
+  "agent": "claude",
+  "link_type": "explicit",
+  "input_tokens": 89,
+  "output_tokens": 36852,
+  "cache_read_tokens": 4946101,
+  "cache_creation_tokens": 94045,
+  "duration_secs": 294,
+  "tool_calls": 50,
+  "files_touched": [
+    "src/response.ts",
+    "test/_perm_test.txt"
+  ],
+  "tool_usage": {
+    "Bash": 5,
+    "Read": 8
+  },
+  "bash_commands": [
+    "ls -la src/response.ts",
+    "ls -la .claude/ 2>/dev/null || echo \"no .claude dir\"",
+    "ls -la .oobo",
+    "pwd && readlink -f src/response.ts",
+    "ls -la ~/bench/repos/h3 2>&1 | head -5"
+  ],
+  "is_subagent": false,
+  "is_estimated": false
+}
