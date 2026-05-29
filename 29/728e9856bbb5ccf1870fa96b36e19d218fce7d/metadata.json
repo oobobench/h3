@@ -1,0 +1,36 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "29728e9856bbb5ccf1870fa96b36e19d218fce7d",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081646,
+  "message": "sync docs",
+  "files_changed": [
+    "docs/2.utils/5.proxy.md"
+  ],
+  "added": 1,
+  "deleted": 1,
+  "file_changes": [
+    {
+      "path": "docs/2.utils/5.proxy.md",
+      "added": 1,
+      "deleted": 1,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 1,
+  "human_deleted": 1,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
