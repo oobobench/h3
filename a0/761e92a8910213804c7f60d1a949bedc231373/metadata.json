@@ -1,0 +1,36 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "a0761e92a8910213804c7f60d1a949bedc231373",
+  "branch": "HEAD",
+  "author": "Pooya Parsa <pooya@pi0.io>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "Pooya Parsa <pooya@pi0.io>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780081643,
+  "message": "refactor: pass single obj to `serializeCookie`",
+  "files_changed": [
+    "src/utils/cookie.ts"
+  ],
+  "added": 2,
+  "deleted": 2,
+  "file_changes": [
+    {
+      "path": "src/utils/cookie.ts",
+      "added": 2,
+      "deleted": 2,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 2,
+  "human_deleted": 2,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
