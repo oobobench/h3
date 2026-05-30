@@ -1,0 +1,36 @@
+{
+  "anchor_schema_version": 1,
+  "oobo_version": "1.1.0",
+  "commit_hash": "2af87c1bc183dc5d61e3fef5f11ab708326c4825",
+  "branch": "bench-work",
+  "author": "oobobench <bench@oobo.ai>",
+  "author_type": "automated",
+  "contributors": [
+    {
+      "name": "oobobench <bench@oobo.ai>",
+      "role": "human"
+    }
+  ],
+  "committed_at": 1780115268,
+  "message": "test: verify knowledge graph ingestion pipeline works end-to-end",
+  "files_changed": [
+    "test-graph-pipeline.txt"
+  ],
+  "added": 1,
+  "deleted": 0,
+  "file_changes": [
+    {
+      "path": "test-graph-pipeline.txt",
+      "added": 1,
+      "deleted": 0,
+      "attribution": "human"
+    }
+  ],
+  "ai_added": 0,
+  "ai_deleted": 0,
+  "human_added": 1,
+  "human_deleted": 0,
+  "ai_percentage": 0.0,
+  "session_ids": [],
+  "transparency_mode": "on"
+}
